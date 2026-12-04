@@ -60,3 +60,5 @@ JSON 字段 camelCase，错误统一为 `error.code/message`。完整契约见 [
 - [开发规范](docs/05-Development-Standards.md)
 - [部署指南](docs/06-Deployment-Guide.md)
 - [开发记录](docs/07-Development-Log.md)
+- [质量评审报告](docs/08-Quality-Review.md)
+- [下阶段任务指导](docs/09-Next-Phase.md)
